@@ -1,7 +1,7 @@
 <!-- jr-brand:start -->
 <div align="center">
   <a href="https://jannikreinhard.com/">
-    <img src="https://raw.githubusercontent.com/JayRHa/.github/main/assets/readme/tool.svg" alt="Jannik Reinhard — Driving AI with passion" width="100%">
+    <img src="https://raw.githubusercontent.com/JayRHa/.github/main/assets/readme/brand-header.png" alt="Jannik Reinhard — Driving AI with passion" width="100%">
   </a>
   <h1>Microsoft Foundry Observability Kit</h1>
   <p><strong>Production observability kit for Microsoft Foundry agents: OpenTelemetry tracing bootstrap, continuous evaluation rules and a KQL query pack for Application Insights.</strong></p>
