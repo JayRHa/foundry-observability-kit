@@ -44,6 +44,10 @@ project.
 
 ## Quickstart
 
+Start with [three synthetic spans](queries/sample.kql) in the query editor. Expect two agent rows, `demo-a` at 1,250 ms followed by `demo-b` at 900 ms. The child tool span shares the first operation ID. It is excluded from agent totals.
+
+For a repeatable dependency set, use Python 3.12 on Linux x86-64 in a fresh virtual environment. From the repository root run `python -m pip install -r requirements.txt -c constraints-py312.txt`. The [December 2026 snapshot](constraints-py312.txt) includes transitive dependencies. It was checked with the package resolver. Cloud resources, model availability and permissions still need separate verification.
+
 ```bash
 git clone https://github.com/JayRHa/foundry-observability-kit.git
 cd foundry-observability-kit

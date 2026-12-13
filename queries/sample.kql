@@ -1,0 +1,10 @@
+// Synthetic dependencies. Run as a standalone query.
+let sample = datatable(operation_Id:string, name:string, duration:real) [
+  "demo-a", "invoke_agent deploy", 1250.0,
+  "demo-a", "tool inventory", 300.0,
+  "demo-b", "invoke_agent review", 900.0
+];
+sample
+| where name startswith "invoke_agent"
+| project operation_Id, name, duration
+| order by duration desc
