@@ -1,6 +1,6 @@
-azure-ai-projects>=2.0.0
+azure-ai-projects>=2.12.1
 azure-identity>=1.17.0
-azure-monitor-opentelemetry>=1.6.0
-opentelemetry-sdk>=1.26.0
-opentelemetry-exporter-otlp>=1.26.0
+azure-monitor-opentelemetry>=1.8.13
+opentelemetry-sdk>=1.46.2
+opentelemetry-exporter-otlp>=1.46.2
 python-dotenv>=1.0.0
